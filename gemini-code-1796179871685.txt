@@ -1,0 +1,150 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[bottom=0.6in,top=0.6in, left=0.7in,right=0.7in]{geometry}
+
+% non-numbered pages
+\pagestyle{empty} 
+
+%%%%%%%%%%% pdflatex %%%%%%%%%
+\usepackage[T1]{fontenc}
+\usepackage{newtxmath,newtxtext}
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% A Few Useful Packages
+\usepackage{parskip}
+\usepackage{titlesec}	
+\usepackage{multirow}
+\usepackage{graphicx}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+\hypersetup{colorlinks,breaklinks,urlcolor={linkcolour!90}, linkcolor={linkcolour!90}}
+
+% line spacing
+\linespread{1.05}
+
+% section reformatting
+\titleformat{\section}{\color{black} \large\bfseries}{}{0em}{}[\color{black}]
+\titlespacing{\section}{0pt}{4pt}{2pt}
+
+\newcommand{\sectitle}[1]{
+    \vspace{1ex}
+    \section{#1}
+    \vspace{-2.8ex}
+    \noindent\rule{\textwidth}{0.7pt}
+    \vspace{-3.2ex}
+}
+
+% new text bold style
+\newsavebox\CBox
+\def\textBF#1{\sbox\CBox{#1}\resizebox{\wd\CBox}{\ht\CBox}{\textcolor{linkcolour}{{#1}}}}
+\parindent=0pt
+
+%-------------------- Begin document ----------------------
+\begin{document}
+
+%-------------------- Title section ----------------------
+\begin{minipage}{\textwidth}
+    \vspace{5ex}
+        \par{
+        \centering
+        \vspace{-0.7in}
+            \textcolor{linkcolour}{\Large \textbf{RAGU BALAN R}}\\
+            \vspace{0.5ex}
+            \textbf{Software Engineer}
+        \par}
+\end{minipage}
+
+%-------------------- Header ----------------------
+\begin{center}
+    \vspace{-1.5ex}
+    Tiruchirappalli, Tamil Nadu \,$\cdot$\, +91 86101 28452 \,$\cdot$\, \href{mailto:ragubalan146@gmail.com}{ragubalan146@gmail.com} \\
+    \href{https://linkedin.com/in/ragu-balan-r}{linkedin.com/in/ragu-balan-r} \,$\cdot$\, \href{https://github.com/ragubalan146-crypt}{github.com/ragubalan146-crypt}
+\end{center}
+
+%%% Professional Summary
+Entry-level Software Engineer (B.Tech Information Technology, 2027) skilled in Python, Java, SQL, Object-Oriented Programming (OOP), Data Structures and Algorithms (DSA), and REST API development with Flask. Hands-on experience in machine learning, natural language processing (NLP), computer vision, generative AI (Groq and Gemini APIs), and IoT (ESP32). Won 1st Prize at an IoT Innovation Hackathon. Seeking a Software Engineer or Process Associate - Technical role.
+
+%-------------------- SECTIONS ----------------------
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\sectitle{Technical Skills}
+
+\textBF{Programming Languages} --- Python, Java, JavaScript, SQL
+
+\textBF{Core Computer Science} --- Object-Oriented Programming (OOP), Data Structures and Algorithms (DSA), DBMS, Problem Solving
+
+\textBF{Backend \& APIs} --- Flask, REST APIs, API Integration, JSON, Postman
+
+\textBF{Databases} --- MySQL, SQLite, MongoDB
+
+\textBF{AI \& Machine Learning} --- Machine Learning, NLP, TF-IDF, Text Classification, Generative AI, LLM APIs (Groq, Gemini), Data Analysis
+
+\textBF{Computer Vision \& IoT} --- OpenCV, MediaPipe, ESP32, Bluetooth
+
+\textBF{Web \& Tools} --- HTML, CSS, Streamlit, Git, GitHub, Debugging, Software Testing
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\sectitle{Work Experience}
+
+\textBF{Generative AI / Machine Learning Intern}
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt, topsep=2pt]
+    \item Developed AI and machine learning applications in Python, including an AI Email Generator (Streamlit, Groq API) and a Fake Review and Spam Detection app (TF-IDF, Flask, SQLite).
+    \item Handled API integration, data processing, testing, and debugging.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\sectitle{Projects}
+
+\textBF{IoT-Based Morse Code Communicator} --- 1st Prize Winner, IoT Innovation Hackathon \hfill 2025 \\
+\textit{Tech Stack: ESP32, Python, OpenCV, MediaPipe, Bluetooth}
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt, topsep=2pt]
+    \item Built a dual-input communication prototype using a physical button and eye-blink detection to generate Morse-code messages.
+    \item Implemented real-time blink detection using Python, OpenCV, and MediaPipe, converting blink patterns into Morse-code sequences.
+    \item Integrated ESP32 with Morse decoding, authentication, LCD display, and Bluetooth-based message transfer.
+    \item Handled timing control, state management, and buffering for reliable real-time communication.
+\end{itemize}
+
+\vspace{1ex}
+\textBF{AI Email Generator} \\
+\textit{Tech Stack: Python, Streamlit, Groq API, Generative AI}
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt, topsep=2pt]
+    \item Built an AI-powered email generator using Python and the Groq API that produces emails from user inputs.
+    \item Developed a Streamlit interface with API integration, input handling, and error handling.
+\end{itemize}
+
+\vspace{1ex}
+\textBF{Fake Review and Spam Detection} \\
+\textit{Tech Stack: Python, Machine Learning, NLP, TF-IDF, Flask, SQLite}
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt, topsep=2pt]
+    \item Built a machine learning application to classify fake and spam reviews from text data.
+    \item Applied TF-IDF vectorization to convert review text into numerical features for model training.
+    \item Integrated the trained model with a Flask web application and stored application data in SQLite.
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\sectitle{Education}
+
+\textBF{B.Tech, Information Technology} -- Saranathan College of Engineering \hfill 2023 --- 2027 \\
+CGPA: 7.47/10
+
+\textBF{Higher Secondary (HSC)} -- Chellammal Matriculation Higher Secondary School \hfill 2022 --- 2023 \\
+Percentage: 82\%
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\sectitle{Certifications \& Achievements}
+
+\begin{itemize}[leftmargin=1.5em, itemsep=1pt, topsep=2pt]
+    \item \textbf{1st Prize, IoT Innovation Hackathon} (2025)
+    \item \textbf{Deep Learning in Complex Products}, InLustro Project-Based Learning Course (July 2025 -- October 2025)
+    \item \textbf{Mastering JavaScript Advanced Application}, InLustro Project-Based Learning Course (February 2025 -- May 2025)
+\end{itemize}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\sectitle{Soft Skills \& Languages}
+
+\textBF{Soft Skills} --- Problem Solving, Analytical Thinking, Team Collaboration, Communication, Quick Learning
+
+\textBF{Languages} --- English (Fluent), Tamil (Native)
+
+\end{document}
